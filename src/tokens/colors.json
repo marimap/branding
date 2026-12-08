@@ -1,0 +1,33 @@
+{
+  "$description": "MariMap brand colours, taken from the website tokens (styles/tokens.css). Format: W3C Design Tokens.",
+  "brand": {
+    "blue": { "$type": "color", "$value": "#4469aa", "$description": "Icon colour. --color-brand" },
+    "blue-light": { "$type": "color", "$value": "#7992c2", "$description": "Icon on dark when blue is required. --color-brand-light" },
+    "navy": { "$type": "color", "$value": "#112641", "$description": "Wordmark colour and dark ground. --color-navy" },
+    "white": { "$type": "color", "$value": "#ffffff", "$description": "Logo on navy and dark grounds" }
+  },
+  "ground": {
+    "abyss": { "$type": "color", "$value": "#020e11", "$description": "Darkest website surface. --color-abyss" },
+    "trench": { "$type": "color", "$value": "#052634", "$description": "--color-trench" },
+    "sand": { "$type": "color", "$value": "#f1ebdf", "$description": "Warm light ground. --color-sand" },
+    "mist": { "$type": "color", "$value": "#f4f4f4", "$description": "Light text on dark. --color-mist" },
+    "foam": { "$type": "color", "$value": "#e5eeee", "$description": "--color-foam" }
+  },
+  "accent": {
+    "seaglass": { "$type": "color", "$value": "#4db8d1", "$description": "Interactive accent. --color-seaglass" },
+    "reef": { "$type": "color", "$value": "#197a9b", "$description": "--color-reef" },
+    "ink": { "$type": "color", "$value": "#0a2330", "$description": "Body text on light. --color-ink" }
+  },
+  "blue-scale": {
+    "50": { "$type": "color", "$value": "#eef2f9" },
+    "100": { "$type": "color", "$value": "#dbe3f1" },
+    "200": { "$type": "color", "$value": "#b7c6e3" },
+    "300": { "$type": "color", "$value": "#93a9d4" },
+    "400": { "$type": "color", "$value": "#7992c2" },
+    "500": { "$type": "color", "$value": "#4469aa" },
+    "600": { "$type": "color", "$value": "#38568c" },
+    "700": { "$type": "color", "$value": "#2d446f" },
+    "800": { "$type": "color", "$value": "#1f3150" },
+    "900": { "$type": "color", "$value": "#112641" }
+  }
+}

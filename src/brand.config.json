@@ -1,0 +1,38 @@
+{
+  "colors": {
+    "icon": "#4469aa",
+    "text": "#112641",
+    "white": "#ffffff",
+    "navy": "#112641",
+    "iconOnDark": "#7992c2"
+  },
+  "variants": {
+    "color": { "icon": "#4469aa", "text": "#112641", "ground": "#f1ebdf", "label": "Colour, for light grounds" },
+    "white": { "icon": "#ffffff", "text": "#ffffff", "ground": "#112641", "label": "White, for navy and dark grounds" },
+    "navy": { "icon": "#112641", "text": "#112641", "ground": "#ffffff", "label": "Navy mono, for one-colour print and light grounds" }
+  },
+  "wordmark": {
+    "text": "MariMap",
+    "wght": 600,
+    "wdth": 116,
+    "tracking": -0.02,
+    "kern": { "Ma": -4, "ri": -8, "iM": 14, "ap": 4 },
+    "note": "Mona Sans at the website's display-xl instance (wght 600, wdth 116) with the site's tracking-display token (-0.02em). Kerning: font defaults plus the hand corrections above, in font units (1000 per em)."
+  },
+  "lockup": {
+    "chosen": "B",
+    "candidates": {
+      "A": { "name": "Emblem-led", "cap": 0.33, "gap": 0.25, "align": "box" },
+      "B": { "name": "Balanced", "cap": 0.40, "gap": 0.20, "align": "optical" },
+      "C": { "name": "Word-led", "cap": 0.47, "gap": 0.16, "align": "optical" }
+    },
+    "stacked": { "wordWidth": 1.6, "gap": 0.17 },
+    "note": "cap and gap are fractions of the globe diameter D. gap runs from the globe edge to the stem of the M. optical aligns the ink centroid of the wordmark (above the baseline) with the globe centre; box aligns the middle of the cap height."
+  },
+  "icon": { "pad": 0.08, "favicon": { "pad": 0.02 }, "tile": { "pad": 0.3, "background": "#112641", "fill": "#ffffff" } },
+  "sizes": {
+    "icon": [16, 32, 64, 128, 256, 512, 1024, 2048, 4096],
+    "lockup": [64, 128, 256, 512, 1024, 2048],
+    "wordmark": [64, 128, 256, 512]
+  }
+}
