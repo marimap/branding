@@ -1,9 +1,9 @@
 {
   "$description": "MariMap brand colours, taken from the website tokens (styles/tokens.css). Format: W3C Design Tokens.",
   "brand": {
-    "blue": { "$type": "color", "$value": "#4469aa", "$description": "Icon colour. --color-brand" },
+    "blue": { "$type": "color", "$value": "#4469aa", "$description": "Icon and wordmark colour in the colour logo. --color-brand" },
     "blue-light": { "$type": "color", "$value": "#7992c2", "$description": "Icon on dark when blue is required. --color-brand-light" },
-    "navy": { "$type": "color", "$value": "#112641", "$description": "Wordmark colour and dark ground. --color-navy" },
+    "navy": { "$type": "color", "$value": "#112641", "$description": "Navy mono logo, and the dark ground for the white logo. --color-navy" },
     "white": { "$type": "color", "$value": "#ffffff", "$description": "Logo on navy and dark grounds" }
   },
   "ground": {

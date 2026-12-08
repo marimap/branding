@@ -10,7 +10,7 @@ The MariMap logo system: the globe icon, the Mona Sans wordmark and the lockups 
 
 | Variant | Use it on | Icon | Wordmark |
 | --- | --- | --- | --- |
-| **Colour** | White, sand and other light grounds | `#4469aa` | `#112641` |
+| **Colour** | White, sand and other light grounds | `#4469aa` | `#4469aa` |
 | **White** | Navy, abyss and dark photography | `#ffffff` | `#ffffff` |
 | **Navy mono** | One-colour print, and light grounds where the blue is not available | `#112641` | `#112641` |
 
@@ -31,12 +31,12 @@ Pick the variant by the ground, not by taste: colour on light, white on dark. If
 
 All proportions are fractions of the globe diameter, **D**.
 
-- **Wordmark size:** cap height 0.40 D.
-- **Gap:** 0.20 D from the edge of the globe to the first stem of the M.
+- **Wordmark size:** cap height 0.37 D.
+- **Gap:** 0.19 D from the edge of the globe to the first stem of the M.
 - **Vertical position:** the optical centre of the wordmark sits on the centre line of the globe. The optical centre is the centre of the letters' ink above the baseline, so the wordmark sits a touch lower than a plain box-centre alignment would put it, which reads as level.
-- **Clear space:** keep **X = 0.40 D** (the cap height) free on every side of a lockup, and 0.25 D around the icon alone.
+- **Clear space:** keep **X = 0.37 D** (the cap height) free on every side of a lockup, and 0.25 D around the icon alone.
 
-The proportions came from a comparison of three candidates against the legacy lockup, kept in [`docs/proportions.png`](docs/proportions.png). The middle candidate won: at 0.33 D the wordmark read as a caption to the icon, and at 0.47 D it crowded the globe and turned the icon into a bullet point.
+The proportions came from a comparison of three candidates against the legacy lockup, kept in [`docs/proportions.png`](docs/proportions.png). The middle candidate won: at 0.33 D the wordmark read as a caption to the icon, and at 0.47 D it crowded the globe and turned the icon into a bullet point. When the wordmark moved to the heavier weight 770, the middle candidate was re-tuned from 0.40 D to 0.37 D (gap 0.20 D to 0.19 D), so the darker letters keep the same balance with the globe. The stacked lockup's wordmark went from 1.6 D to 1.54 D wide for the same reason.
 
 ### Minimum sizes
 
@@ -53,8 +53,8 @@ The icon is detailed artwork. Below 24 px its coral and seagrass merge into text
 
 | | Name | Hex | Role |
 | --- | --- | --- | --- |
-| <img src="docs/swatches/4469aa.png" width="20" height="20" alt=""> | Brand blue | `#4469aa` | The icon |
-| <img src="docs/swatches/112641.png" width="20" height="20" alt=""> | Navy | `#112641` | The wordmark, and the dark ground for the white logo |
+| <img src="docs/swatches/4469aa.png" width="20" height="20" alt=""> | Brand blue | `#4469aa` | The icon and the wordmark in the colour logo |
+| <img src="docs/swatches/112641.png" width="20" height="20" alt=""> | Navy | `#112641` | The navy mono logo, and the dark ground for the white logo |
 | <img src="docs/swatches/ffffff.png" width="20" height="20" alt=""> | White | `#ffffff` | The logo on dark grounds |
 | <img src="docs/swatches/7992c2.png" width="20" height="20" alt=""> | Blue light | `#7992c2` | The favicon in dark browser themes |
 | <img src="docs/swatches/f1ebdf.png" width="20" height="20" alt=""> | Sand | `#f1ebdf` | Warm light ground |
@@ -65,7 +65,7 @@ The full palette, matching the website tokens, is in [`dist/tokens/colors.json`]
 
 ## Type
 
-- **[Mona Sans](https://github.com/github/mona-sans)** for display and text ([Google Fonts](https://fonts.google.com/specimen/Mona+Sans)). The wordmark is Mona Sans at weight 600 and width 116, the same instance as the largest headlines on the website, with -0.02 em tracking and hand-set kerning. It is outlined to paths, so it renders the same everywhere and needs no font.
+- **[Mona Sans](https://github.com/github/mona-sans)** for display and text ([Google Fonts](https://fonts.google.com/specimen/Mona+Sans)). The wordmark is Mona Sans at weight 770 and width 116, with -0.02 em tracking and hand-set kerning. The weight matches the stem thickness of the legacy Poppins Bold wordmark (stem 0.24 of the cap height); the width is the one the largest headlines on the website use. It is outlined to paths, so it renders the same everywhere and needs no font.
 - **[Martian Mono](https://github.com/evilmartians/mono)** for labels, coordinates and data ([Google Fonts](https://fonts.google.com/specimen/Martian+Mono)).
 
 Do not set "MariMap" in a live font as a stand-in for the logo. In running text, write the name as one word with two capitals: MariMap.
