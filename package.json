@@ -1,0 +1,20 @@
+{
+  "name": "marimap-branding",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MariMap logo system: icon, wordmark, lockups and brand tokens, built from source.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-icon.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "fontkit": "^3.0.0",
+    "sharp": "^0.35.6"
+  }
+}
