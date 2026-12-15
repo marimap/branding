@@ -4622,6 +4622,204 @@
         256,
         1024
       ]
+    },
+    {
+      "id": "seagrass-meadow",
+      "label": "seagrass meadow",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fringing-reef",
+      "label": "fringing reef",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "mangrove-nursery",
+      "label": "mangrove nursery",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "salt-marsh",
+      "label": "salt marsh",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sandy-bottom",
+      "label": "sandy bottom",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "rocky-shore",
+      "label": "rocky shore",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "manatee",
+      "label": "manatee",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "spotted-eagle-ray",
+      "label": "spotted eagle ray",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "queen-angelfish",
+      "label": "queen angelfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "parrotfish",
+      "label": "parrotfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "nurse-shark",
+      "label": "nurse shark",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "blue-heron",
+      "label": "blue heron",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "flamingo",
+      "label": "flamingo",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "long-spined-urchin",
+      "label": "long spined urchin",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "queen-conch",
+      "label": "queen conch",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "jellyfish",
+      "label": "jellyfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "butterflyfish",
+      "label": "butterflyfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "lionfish",
+      "label": "lionfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
     }
   ]
 }

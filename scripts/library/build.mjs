@@ -1,3 +1,4 @@
+import {habitats,wildlife,paintPlate} from "../../src/pictograms/coastal.mjs"
 import {guide} from "./guide.mjs"
 import {readFileSync, writeFileSync, mkdirSync} from "node:fs"
 import {join} from "node:path"
@@ -38,6 +39,8 @@ for(const [group,entries] of Object.entries(families)){
  }
 }
 for(const {id,group} of read(join(vectorRoot,'originals.json'))){
+ // Keep the original trace for provenance. Its stable public ID now uses the new plate.
+ if(group==='habitat'&&id==='mangrove')continue
  const {w,h,layers}=read(join(vectorRoot,group,id+'.json'))
  const scale=3/Math.max(w,h)
  const transform=`translate(${16-5*w*scale} ${16+5*h*scale}) scale(${scale} -${scale})`
@@ -49,6 +52,11 @@ for(const {id,group} of read(join(vectorRoot,'originals.json'))){
   }).join('')
   return `<g transform="${transform}">${geometry}</g>`
  })
+}
+for(const [group,plates] of Object.entries({habitat:habitats,wildlife})){
+ for(const [id,plate] of Object.entries(plates)){
+  emit(id,group,'illustration',(a,b)=>paintPlate(plate,a,b))
+ }
 }
 const manifest={colors,svg:'{variant}/{group}/{id}.svg',png:'{variant}/{group}/{id}-{size}.png',items}
 save('ICONS.md',guide(manifest))

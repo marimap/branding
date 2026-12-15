@@ -1,3 +1,4 @@
+import {habitats,wildlife} from "../../src/pictograms/coastal.mjs"
 import {guide} from "./guide.mjs"
 import {readFileSync,readdirSync} from "node:fs"
 import {join} from "node:path"
@@ -47,7 +48,7 @@ for(const x of items){
 }
 for(const p of readdirSync(dir,{recursive:true}).filter(x=>/\.(svg|png)$/.test(x)))assert(assets.has(p),'Unexpected output '+p)
 const original=JSON.parse(readFileSync(join(SRC,'pictograms/originals.json')))
-assert.deepEqual(new Set(items.filter(a=>a.kind==='illustration').map(a=>a.id)),new Set(original.map(x=>x.id)))
+assert.deepEqual(new Set(items.filter(a=>a.kind==='illustration').map(a=>a.id)),new Set([...original.map(x=>x.id), ...Object.keys(habitats), ...Object.keys(wildlife)]))
 const keys='sites map record down right plus minus sun moon calendar close arrow quad line pin branch layers flow file check expand shrink hex leaf report menu search office fish sat'.split(' ')
 keys.forEach(k=>assert(seen.has(k),'Missing cycle icon '+k))
 console.log('Verified',seen.size,'icons,',svg,'two-ink SVGs,',png,'PNG renders,',keys.length,'prototype keys')

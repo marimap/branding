@@ -2,7 +2,7 @@
 
 [Browse the illustrated index](ICONS.md) · [Manifest](catalog.json) · [Brand guide](../README.md)
 
-The library contains 327 interface symbols and 32 illustrations in 20 categories. Each asset has four colour variants, a scalable SVG and transparent PNGs. The logo files remain in [dist](../dist).
+The library contains 327 interface symbols and 50 illustrations in 20 categories. Each asset has four colour variants, a scalable SVG and transparent PNGs. The logo files remain in [dist](../dist).
 
 ## Find a file
 
@@ -13,7 +13,17 @@ For direct access, read the item's group, ID and sizes from the manifest. Use `{
 ## Two scales
 
 - **Interface symbols** use the 32-unit drawing grid, a rounded 2.15-unit stroke and a second ink for landmarks, joints, nodes or field marks. Use SVG for navigation and tools. Use the 24, 48, 64, 256 or 1024 px transparent PNG for consumers that cannot render SVG. Keep a generous hit target around a small symbol.
-- **Marine illustrations** preserve recognisable silhouettes and require more space. Use SVG, 64, 256 or 1024 px PNG on survey cards, habitat selectors and reports. The silhouettes are traced interpretations. Do not use them to identify a species, infer site conditions or represent evidence.
+- **Marine illustrations** preserve recognisable silhouettes and require more space. Use SVG, 64, 256 or 1024 px PNG on survey cards, habitat selectors and reports. The collection combines original vector artwork with traced interpretations. Do not use them to identify a species, infer site conditions or represent evidence.
+
+## Coastal illustrations
+
+| Use | Illustration | Related interface symbol |
+|---|---|---|
+| Reef habitat | [Fringing reef](lagoon/habitat/fringing-reef.svg) | [Coral reef](navy/restoration/coral-reef.svg) |
+| Submerged meadow | [Seagrass meadow](lagoon/habitat/seagrass-meadow.svg) | [Seagrass](navy/restoration/seagrass.svg) |
+| Intertidal forest | [Mangrove](lagoon/habitat/mangrove.svg) and [underwater nursery](lagoon/habitat/mangrove-nursery.svg) | [Prop roots](navy/restoration/mangrove-roots.svg) |
+
+The mangrove plate replaces the earlier trace at the same public path. Its original trace remains in the source archive. The habitat collection also includes salt marsh, sandy bottom and rocky shore. The wildlife collection adds manatee, spotted eagle ray, queen angelfish, parrotfish, nurse shark, blue heron, flamingo, long-spined urchin, queen conch, jellyfish, butterflyfish and lionfish. These illustrations are visual references. Availability in this library says nothing about a sighting, local range or enabled survey type.
 
 ## Palette
 
@@ -49,6 +59,7 @@ Start with Node.js 20 or later and run `npm ci` in the repository root on a fres
 | [Symbol families](../src/pictograms/symbols.mjs) | Common controls, navigation, surveys, imagery and data |
 | [Field symbols](../src/pictograms/field-symbols.mjs) | Restoration, organisation and settings |
 | [Product symbols](../src/pictograms/product-symbols.mjs) | Workspace, field, map, governance and analysis tools |
+| [Coastal plates](../src/pictograms/coastal.mjs) | Original habitat and wildlife paths, including the replacement mangrove |
 | [Illustration sources](../src/pictograms/originals.json) | Selected input names and hashes for the traced geometry |
 | [Guide generator](../scripts/library/guide.mjs) | Category order, descriptions and Markdown index |
 | [Catalogue template](../scripts/library/catalog.html) | Search, display names, categories and download controls |
@@ -67,4 +78,4 @@ npm run verify
 
 The build only writes the owned assets in this folder. Verification rejects stale exports, duplicate renders, missing prototype IDs, external images, single-ink files, off-palette paints and clipped artwork. The original logo check is independent.
 
-[Source provenance](../src/pictograms/originals.json) contains the selected names and input hashes. The illustrations were adapted from the owner's marine artwork, including a mangrove from the archived MariMap assets. Original sources remain external. The optional [source importer](../scripts/library/trace.mjs) needs Potrace 1.16 and the two source directories named at the top of that file. Routine builds only need the stored vector contours. Review generated geometry visually before accepting any import. Do not import unrelated marks or a whole historical folder by default. Rights to source artwork remain with their owners. See [repository licensing](../LICENSE.md).
+[Source provenance](../src/pictograms/originals.json) contains the selected names and input hashes. The traced illustrations were adapted from the owner's marine artwork, including a mangrove from the archived MariMap assets. Original sources remain external. The optional [source importer](../scripts/library/trace.mjs) needs Potrace 1.16 and the two source directories named at the top of that file. Routine builds only need the stored vector contours. Review generated geometry visually before accepting any import. Do not import unrelated marks or a whole historical folder by default. Rights to source artwork remain with their owners. See [repository licensing](../LICENSE.md).

@@ -1,0 +1,53 @@
+/* Pair with foundation.css. Keep placement relative to the busy region. */
+.mm-wait {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: var(--mm-3);
+  min-block-size: var(--mm-wait-height, 16rem);
+  color: var(--mm-muted);
+  font: var(--mm-medium) .875rem/1.45 var(--mm-sans);
+}
+.mm-wait svg { display: block; width: 5rem; height: auto; overflow: visible; }
+.mm-wait polygon {
+  color: var(--mm-action);
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+  fill: currentColor;
+  fill-opacity: .18;
+}
+.mm-wait polygon:first-child { fill-opacity: 1; }
+.mm-wait polygon:nth-child(3n) { color: var(--mm-highlight); fill-opacity: .42; }
+.mm-wait--inline {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--mm-target);
+  gap: var(--mm-2);
+}
+.mm-wait--inline svg { width: 2rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .mm-wait polygon {
+    animation: mm-outline 360ms ease-out backwards,
+      mm-tide 600ms cubic-bezier(.22,1,.36,1) calc(360ms + var(--mm-lag, 0ms)) backwards;
+  }
+  .mm-wait polygon:nth-child(2) { --mm-lag: 40ms; }
+  .mm-wait polygon:nth-child(3) { --mm-lag: 80ms; }
+  .mm-wait polygon:nth-child(4) { --mm-lag: 120ms; }
+  .mm-wait polygon:nth-child(5) { --mm-lag: 160ms; }
+  .mm-wait polygon:nth-child(6) { --mm-lag: 200ms; }
+  .mm-wait polygon:nth-child(7) { --mm-lag: 240ms; }
+}
+[data-motion="reduced"] .mm-wait polygon,
+.mm-wait[data-motion="reduced"] polygon { animation: none; }
+@keyframes mm-outline {
+  from { stroke-dasharray: 100; stroke-dashoffset: 100; }
+  to { stroke-dasharray: 100; stroke-dashoffset: 0; }
+}
+@keyframes mm-tide {
+  0% { fill-opacity: 0; }
+  45% { fill-opacity: 1; }
+}
+@media (forced-colors: active) {
+  .mm-wait polygon { stroke: CanvasText; fill: CanvasText; }
+}
