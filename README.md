@@ -4,6 +4,18 @@
 
 The MariMap logo system: the globe icon, the Mona Sans wordmark and the lockups that join them. Every file in [`dist/`](dist) is built from source with `npm run build`, so sizes, colours and spacing stay exact across formats.
 
+## Design system
+
+[Shared CSS and usage](design/README.md) · [Tokens](design/foundation.css) · [H3 loading animation](design/loading.css) · [Interactive examples](design/index.html)
+
+Open the interactive examples locally after cloning. Switch between website and application settings, light and dark surfaces, and reduced motion. The sample uses the same CSS distributed here.
+
+## Brand library
+
+**[Browse all 377 icons on GitHub](library/ICONS.md)** · [Usage and maintenance](library/README.md)
+
+After cloning or extracting the repository, open [the local catalogue](library/index.html) in a browser to browse MariMap lockups, marine illustrations and app symbols. The [icon guide](library/README.md) covers palette pairs, sizing, source files and verification. [Machine-readable catalogue](library/catalog.json).
+
 ## Logo variants
 
 ![The logo in colour on sand, navy on white and white on navy](docs/variants.png)

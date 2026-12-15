@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MariMap · Design reference</title>
+  <link rel="stylesheet" href="foundation.css">
+  <link rel="stylesheet" href="loading.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main, header { width: min(73rem, 92%); margin: auto; }
+    header, .row, nav { display:flex; align-items:center; flex-wrap:wrap; gap:var(--mm-3); }
+    header, .row { justify-content:space-between; }
+    header { border-bottom: 1px solid var(--mm-line); padding:var(--mm-5) 0; }
+    header img { width:8rem; }
+    main { padding-block:var(--mm-10); }
+    button,select { color:inherit; background:var(--mm-surface); border:1px solid var(--mm-control-line); font:500 .875rem var(--mm-sans); padding:var(--mm-2) var(--mm-3); border-radius:var(--mm-radius-control); cursor:pointer; min-height:var(--mm-target); }
+    a { color:var(--mm-highlight); text-underline-offset:.2em; }
+    .mm-title { margin:var(--mm-3) 0; }
+    p { margin:var(--mm-2) 0 0; color:var(--mm-muted); max-width:60ch; }
+    .examples { display:grid; grid-template-columns:1.55fr 1fr; gap:var(--mm-gutter); margin-top:var(--mm-section-gap); }
+    .examples .mm-panel { display:flex; flex-direction:column; }
+    .examples .row { min-height:var(--mm-target); }
+    .examples .foot { min-height:calc(var(--mm-target) + var(--mm-4) + var(--mm-edge)); }
+    .habitats, .examples .mm-wait:not(.mm-wait--inline) { flex:1; align-items:center; }
+    .habitats { display:grid; grid-template-columns:repeat(3,1fr); gap:var(--mm-4); margin-block:var(--mm-5); }
+    .habitats img { width:min(100%,10rem); aspect-ratio:1; display:block; margin:auto; }
+    figure { text-align:center; font-weight:var(--mm-medium); margin:0; }
+    .foot { border-top:var(--mm-edge) solid var(--mm-line); padding-top:var(--mm-4); }
+    .mm-wait { --mm-wait-height: 14rem; }
+    .meta { font-size:.875rem; }
+    @media (max-width:52rem) { .examples { grid-template-columns:1fr; } }
+    @media (max-width:30rem) {
+      main { padding-block:var(--mm-6); }
+      nav { gap:var(--mm-2); }
+      .habitats { gap:var(--mm-2); font-size:.8125rem; }
+      nav button,nav select { padding-inline:var(--mm-2); }
+    }
+  </style>
+</head>
+<body data-mm="app" data-theme="light">
+<header>
+  <img id="brand" alt="MariMap" src="../dist/lockup-horizontal/marimap-horizontal-color.svg">
+  <nav aria-label="Preview controls">
+    <select aria-label="Layout" id="layout"><option value="app">Application</option><option value="site">Website</option></select>
+    <button id="theme" type="button">Dark mode</button>
+    <button id="motion" type="button" aria-pressed="false">Reduce motion</button>
+  </nav>
+</header>
+<main>
+  <div class="mm-label">Design reference　/　Coastal monitoring</div>
+  <h1 class="mm-title">Habitats of the Caribbean</h1>
+  <p>Compare the same content across the website and application. The type scale and spacing change with the layout.</p>
+  <div class="examples">
+    <section class="mm-panel">
+      <div class="row"><h2 class="mm-heading">Coastal habitats</h2><a href="../library/ICONS.md">Icon index</a></div>
+      <div class="habitats">
+        <figure><img alt="" src="../library/lagoon/habitat/fringing-reef.svg"><figcaption>Coral reef</figcaption></figure>
+        <figure><img alt="" src="../library/lagoon/habitat/seagrass-meadow.svg"><figcaption>Seagrass</figcaption></figure>
+        <figure><img alt="" src="../library/lagoon/habitat/mangrove.svg"><figcaption>Mangrove</figcaption></figure>
+      </div>
+      <div class="row foot meta"><span class="mm-number">3 of 11 habitat illustrations</span><a href="../library/index.html">Browse the library</a></div>
+    </section>
+    <section class="mm-panel">
+      <div class="row"><h2 class="mm-heading">Page loading</h2><button class="mm-button" id="replay" type="button">Replay</button></div>
+      <div role="status" class="mm-wait">
+<svg viewBox="0 0 96 92" aria-hidden="true" focusable="false">
+  <polygon transform="translate(48 46)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(77 46)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(62.5 71)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(33.5 71)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(19 46)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(33.5 21)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+  <polygon transform="translate(62.5 21)" points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" pathLength="100"/>
+</svg>
+        <span>Loading surveys…</span>
+      </div>
+      <div class="row foot meta"><span>Panel refresh</span><div role="status" class="mm-wait mm-wait--inline"><span>Updating map…</span></div></div>
+    </section>
+  </div>
+</main>
+<script>
+  const byId = id => document.getElementById(id)
+  const root = document.body
+  const grid = document.querySelector('.mm-wait svg')
+  document.querySelector('.mm-wait--inline').prepend(grid.cloneNode(true))
+  byId('layout').onchange = e => { root.dataset.mm = e.target.value }
+  byId('theme').onclick = () => {
+    const dark = root.dataset.theme !== 'dark'
+    root.dataset.theme = dark ? 'dark' : 'light'
+    byId('theme').textContent = dark ? 'Light mode' : 'Dark mode'
+    byId('brand').src = '../dist/lockup-horizontal/marimap-horizontal-'+(dark?'white':'color')+'.svg'
+    for(const img of document.querySelectorAll('figure img')) {
+      img.src = img.src.replace(/library\/(lagoon|white)\//, 'library/'+(dark?'white':'lagoon')+'/')
+    }
+  }
+  const motionQuery = matchMedia('(prefers-reduced-motion: reduce)')
+  const applyMotion = () => {
+    const reduced = motionQuery.matches || byId('motion').getAttribute('aria-pressed') === 'true'
+    root.dataset.motion = reduced ? 'reduced' : 'standard'
+    byId('motion').disabled = motionQuery.matches
+    byId('motion').textContent = motionQuery.matches ? 'Reduced by system' : 'Reduce motion'
+    byId('replay').disabled = reduced
+    byId('replay').textContent = reduced ? 'Static' : 'Replay'
+  }
+  byId('motion').onclick = e => {
+    e.target.setAttribute('aria-pressed',String(root.dataset.motion !== 'reduced'))
+    applyMotion()
+  }
+  motionQuery.addEventListener('change',applyMotion)
+  applyMotion()
+  byId('replay').onclick = () => {
+    for(const svg of document.querySelectorAll('.mm-wait svg')) svg.replaceWith(grid.cloneNode(true))
+  }
+</script>
+</body>
+</html>

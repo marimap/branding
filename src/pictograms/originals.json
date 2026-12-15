@@ -1,0 +1,510 @@
+[
+  {
+    "id": "crab",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "crab.png",
+    "inputs": [
+      {
+        "file": "crab.png",
+        "sha256": "d6f7d3dbaef3757e6d8a5eba0ace4838b664c5f5b487e5a8efce663ad9a2eeef"
+      },
+      {
+        "file": "crab.webp",
+        "sha256": "d034020bf6dbff928566e834fbd16c077e35f37fcea66315c220515982cc9f8a"
+      }
+    ]
+  },
+  {
+    "id": "dolphin",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "dolphin.png",
+    "inputs": [
+      {
+        "file": "dolphin.png",
+        "sha256": "9d14091a0c3ea3e6b103362ead3be9fca1518688f1fe73b8147572a4c4e74176"
+      },
+      {
+        "file": "dolphin.webp",
+        "sha256": "9220dfaf91884b2c79935d0f8370d9d404aae5c4c20305628ffa28073ae646fe"
+      }
+    ]
+  },
+  {
+    "id": "reef-fish",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "fish.png",
+    "inputs": [
+      {
+        "file": "fish.png",
+        "sha256": "3c447bc1efd3aec5744b9dedb635d95827fcb4310c8476e4a2f04b335b339ad8"
+      },
+      {
+        "file": "fish.webp",
+        "sha256": "62ae7b9622a2d4cea5d3a10d25e4129d3c06ebc856bf14e98d7f0a59e84eb77d"
+      }
+    ]
+  },
+  {
+    "id": "lobster",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "lobster.png",
+    "inputs": [
+      {
+        "file": "lobster.png",
+        "sha256": "78688857b0b7167b37c7d03f430bec6c0a7b63dfb7d02b79701b2e858996f977"
+      },
+      {
+        "file": "lobster.webp",
+        "sha256": "32a1aba3eb056e7b4f89d86b834081f443a02551dc8d53a493e4a2a78bd23ba7"
+      }
+    ]
+  },
+  {
+    "id": "manta-ray",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "manta_ray.png",
+    "inputs": [
+      {
+        "file": "manta_ray.png",
+        "sha256": "993e2eb1adceb99f5f39645c115587614d1e9a56cf9d967bd68bff0ca227a126"
+      },
+      {
+        "file": "manta_ray.webp",
+        "sha256": "e41d14ce8fcf0d5b60e57ee7087b67804d88df6514afffb531b138c5db29fcfc"
+      }
+    ]
+  },
+  {
+    "id": "ocean-sunfish",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "mola_mola.png",
+    "inputs": [
+      {
+        "file": "mola_mola.png",
+        "sha256": "c7a0f0fa75a000c037814e47e100f439aea5b0ff5c9cfc1acaa89893d2c3c4aa"
+      },
+      {
+        "file": "mola_mola.webp",
+        "sha256": "6d0b211beeb3edcb9c29a460a75cb4c1001b1f0205f734fe550ec27478020482"
+      }
+    ]
+  },
+  {
+    "id": "moray-eel",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "moray.png",
+    "inputs": [
+      {
+        "file": "moray.png",
+        "sha256": "304753d58a04394996d5667f1c80f164b0e07700aa50fc53c3565d66bfae471a"
+      },
+      {
+        "file": "moray.webp",
+        "sha256": "72a088c0304a9727f13ae897216185770988a3aaeed11e7cdff4b7afb0b159d3"
+      }
+    ]
+  },
+  {
+    "id": "nudibranch",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "nudibranch.png",
+    "inputs": [
+      {
+        "file": "nudibranch.png",
+        "sha256": "063380896a9a0e6861e307af39516304124a28c3f3f91eacb53a89d2b5c407ad"
+      },
+      {
+        "file": "nudibranch.webp",
+        "sha256": "3141081b126a6bd11c5945046d100d2b493a6e7830f8f6cedba660fc98701611"
+      }
+    ]
+  },
+  {
+    "id": "octopus",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "octopus.png",
+    "inputs": [
+      {
+        "file": "octopus.png",
+        "sha256": "02ebdcbc168a87c18243790255e25da73daeea51b2b9145abb07ed590f093e17"
+      },
+      {
+        "file": "octopus.webp",
+        "sha256": "622d3428f096dba5406660c2eb888f859cef20a383b788645ab011cd8eecad8e"
+      }
+    ]
+  },
+  {
+    "id": "orca",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "orca.png",
+    "inputs": [
+      {
+        "file": "orca.png",
+        "sha256": "72c38354b2b2a338b4809a22d8f302601faf47a1305ac1a3d1008d8422e7221c"
+      },
+      {
+        "file": "orca.webp",
+        "sha256": "c1e5b1e05552ab89059a70a94e703431af11e82e97c02bd58d108f33404d8b5f"
+      }
+    ]
+  },
+  {
+    "id": "sea-sponge",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "sea_sponge.png",
+    "inputs": [
+      {
+        "file": "sea_sponge.png",
+        "sha256": "c66661ee1f4320ea13144e10022fbfd3437c0fa7cae187f9c97c48b379946e38"
+      },
+      {
+        "file": "sea_sponge.webp",
+        "sha256": "929bcc7f3102c05328078db3a42a2e13712af680ceeb9074dd63c46b4d43be0d"
+      }
+    ]
+  },
+  {
+    "id": "seahorse",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "seahorse.png",
+    "inputs": [
+      {
+        "file": "seahorse.png",
+        "sha256": "17aa94dcda9c086e0c1404edd3a87247e88ef6d61ddc4e5130e5f776957a749a"
+      },
+      {
+        "file": "seahorse.webp",
+        "sha256": "924c9a193d0bb00ed99bfeaf4580a50c6a8dbef52c5fff3309264b93795ade90"
+      }
+    ]
+  },
+  {
+    "id": "starfish",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "starfish.png",
+    "inputs": [
+      {
+        "file": "starfish.png",
+        "sha256": "bc86bc0c7aaeb6dec5b0d8063f135cfa6f308f8e8ee1726d23cb87536ad6e6c9"
+      },
+      {
+        "file": "starfish.webp",
+        "sha256": "ec7d7c191140a9070ad48f796052e718652a4621a066c53c373320ef08f5c752"
+      }
+    ]
+  },
+  {
+    "id": "thresher-shark",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "tresher_shark.png",
+    "inputs": [
+      {
+        "file": "tresher_shark.png",
+        "sha256": "9ccc97d6ebc9c634523f34126dbe431050486256d0a7f1d31f608a79d45a9aa8"
+      },
+      {
+        "file": "tresher_shark.webp",
+        "sha256": "0e85ae15eda77da045b092419a9d0c341ddcf676ef46efb347dcdcc5e0974440"
+      }
+    ]
+  },
+  {
+    "id": "turtle",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "turtle.png",
+    "inputs": [
+      {
+        "file": "turtle.png",
+        "sha256": "348f49898606d9930a00a03a593b77169b2cde0cefc66df066d1481fe07edff3"
+      },
+      {
+        "file": "turtle.webp",
+        "sha256": "01d23a3b7c094435801a777e8b35212e915457b5ecd4fa495ba334c6e80d5b76"
+      }
+    ]
+  },
+  {
+    "id": "whale-shark",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "whale_shark.png",
+    "inputs": [
+      {
+        "file": "whale_shark.png",
+        "sha256": "e50f4496378bc0a206506adb1e6e7539a77d50ac630d98e12c4fd33e851250dd"
+      },
+      {
+        "file": "whale_shark.webp",
+        "sha256": "69be197d767dd20df5a17faaaca366dd491534d3a052e847a09bd17f95732b4a"
+      }
+    ]
+  },
+  {
+    "id": "whale",
+    "group": "wildlife",
+    "origin": "brand/icons",
+    "source": "whale.png",
+    "inputs": [
+      {
+        "file": "whale.png",
+        "sha256": "42814c3942c703c45334daf83b5f7646d64af43f553e711af815772e0f5be30b"
+      },
+      {
+        "file": "whale.webp",
+        "sha256": "193891d8297a44f0a47a7f17ed665724e7267c19c16351887e12abffaff7daef"
+      }
+    ]
+  },
+  {
+    "id": "artificial-reef",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "artificial_reef.png",
+    "inputs": [
+      {
+        "file": "artificial_reef.png",
+        "sha256": "1b3be74bcc1b5cbce741aebf4de0edd9548073e6234cbf96b0a200a5c918ca1b"
+      },
+      {
+        "file": "artificial_reef.webp",
+        "sha256": "4dd156e18c62b31a1c832a2e973484206dace73335e4d6d6ae4773ae6288051f"
+      }
+    ]
+  },
+  {
+    "id": "coral-nursery",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "coral_nursery.png",
+    "inputs": [
+      {
+        "file": "coral_nursery.png",
+        "sha256": "3ce467b7b85170b52d1339c83d795da241962546ffc223a6bc441b33dc94ff2e"
+      },
+      {
+        "file": "coral_nursery.webp",
+        "sha256": "204949f8b49abb8331a021bf66e82aaad4589e545560ec431e4c47db9f73c30e"
+      }
+    ]
+  },
+  {
+    "id": "kelp-monitoring",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "kelp_monitoring.png",
+    "inputs": [
+      {
+        "file": "kelp_monitoring.png",
+        "sha256": "a0d8f9e07a79f681544bc7c7b9c1c2b0adf51cfd10e47544ec38da3c3d6337e4"
+      },
+      {
+        "file": "kelp_monitoring.webp",
+        "sha256": "e7ba3cbc92bbd82311e4ce5f1d87be92d230c1c1827db7d2cd114950f06b11d7"
+      }
+    ]
+  },
+  {
+    "id": "lionfish-monitoring",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "lionfish_monitoring.png",
+    "inputs": [
+      {
+        "file": "lionfish_monitoring.png",
+        "sha256": "68d96583f18cabe4171d7b16ebf6f8d1a056077153791a3a5418ece4fdc27483"
+      },
+      {
+        "file": "lionfish_monitoring.webp",
+        "sha256": "f91e5e081ee09ac6e047722fa97f5123a8d51c4d185bd023f3749eb812101217"
+      }
+    ]
+  },
+  {
+    "id": "microfragmentation",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "micro_fragmentation.png",
+    "inputs": [
+      {
+        "file": "micro_fragmentation.png",
+        "sha256": "33efa401dd27794b6fa69ae9db2460772566b4057797fa7852dbfd6f59228a35"
+      },
+      {
+        "file": "micro_fragmentation.webp",
+        "sha256": "04067d1077c2adf322b9996a264e58b01f56142d2a433ec1fd328ba52151b0b7"
+      }
+    ]
+  },
+  {
+    "id": "diver-survey",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "reef_monitoring_2.png",
+    "inputs": [
+      {
+        "file": "reef_monitoring_2.png",
+        "sha256": "fe5464775aceec3a57e2a06a031e29c0277fe75ec47f5415dc596607a21c4c78"
+      },
+      {
+        "file": "reef_monitoring_2.webp",
+        "sha256": "9e6ade73e1a29e6fcc0bda2632998c1629438cbf3c0b56a987e2f6237cc6c2bd"
+      }
+    ]
+  },
+  {
+    "id": "reef-monitoring",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "reef_monitoring.png",
+    "inputs": [
+      {
+        "file": "reef_monitoring.png",
+        "sha256": "9ff6009a34a0b64d5bd14679c3ea1cbff8917fd1f6ac58fad9f87b8d03bccbc0"
+      },
+      {
+        "file": "reef_monitoring.webp",
+        "sha256": "de7a7e1d6eb122472cbefde827c41df64f4927db46c6030c38106f3ce52c910f"
+      }
+    ]
+  },
+  {
+    "id": "seagrass-monitoring",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "seagrass_monitoring.png",
+    "inputs": [
+      {
+        "file": "seagrass_monitoring.png",
+        "sha256": "123948638809586ad96c18a1f26accb0ec7deca59d415eadac94ededd4357319"
+      },
+      {
+        "file": "seagrass_monitoring.webp",
+        "sha256": "bb90af4ec95c0c0893fb3c0d04612fb02274c4eceedfaa86ef7f48cd6fd94484"
+      }
+    ]
+  },
+  {
+    "id": "underwater-photography",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "underwater_photography.png",
+    "inputs": [
+      {
+        "file": "underwater_photography.png",
+        "sha256": "6689acc3b59266939aa2ffc33e8e3bd5de0b13403095a29ab57bb30d3dc8748c"
+      },
+      {
+        "file": "underwater_photography.webp",
+        "sha256": "c201576e5ab4d382bfc5b38df57dbd20508ec1550fb35896c0acae63926065b9"
+      }
+    ]
+  },
+  {
+    "id": "dive-team",
+    "group": "fieldwork",
+    "origin": "brand/icons",
+    "source": "diver_multiple.png",
+    "inputs": [
+      {
+        "file": "diver_multiple.png",
+        "sha256": "9985d06cbbc9ec8a4b5fc5a802de4f0df7228e2bd0102c30e3c4b63de7027ae0"
+      },
+      {
+        "file": "diver_multiple.webp",
+        "sha256": "e940ca23b672e89934b0d74dfb89ba78807ee209cbdf02c4a2267167d74fc0b2"
+      }
+    ]
+  },
+  {
+    "id": "hard-coral",
+    "group": "habitat",
+    "origin": "brand/icons",
+    "source": "hard_coral.png",
+    "inputs": [
+      {
+        "file": "hard_coral.png",
+        "sha256": "e432ac3b4542fd02e1596576e16c95496867c78d4c664c7012acf255504db3da"
+      },
+      {
+        "file": "hard_coral.webp",
+        "sha256": "2678b4db93ccd2d976e8a6f4fad31fa7a370648ce12648a3df664577f3a1f25b"
+      }
+    ]
+  },
+  {
+    "id": "kelp-forest",
+    "group": "habitat",
+    "origin": "brand/icons",
+    "source": "kelp_forest.png",
+    "inputs": [
+      {
+        "file": "kelp_forest.png",
+        "sha256": "925570e0d87bda9a96ddacf45568f9945956bf50a1f5e73bde0ccc9e21eae5a7"
+      },
+      {
+        "file": "kelp_forest.webp",
+        "sha256": "c1ea4c319f08bd0f1ca3ff6e56a94df7d2a39f90b2c8dba9d4c0f4f9ab508719"
+      }
+    ]
+  },
+  {
+    "id": "marine-ecology",
+    "group": "habitat",
+    "origin": "brand/icons",
+    "source": "marine_ecology.png",
+    "inputs": [
+      {
+        "file": "marine_ecology.png",
+        "sha256": "348cf8f999b0c4134ff81fe545853d1a86e9e88d7a690e68008971911d15e6b8"
+      },
+      {
+        "file": "marine_ecology.webp",
+        "sha256": "256e54d5c15b9f3bd3f045f11f14aece30ed5a2273b9828b66dec29643915d03"
+      }
+    ]
+  },
+  {
+    "id": "soft-coral",
+    "group": "habitat",
+    "origin": "brand/icons",
+    "source": "soft_coral.png",
+    "inputs": [
+      {
+        "file": "soft_coral.png",
+        "sha256": "6a0d7e9245b7de081c51bfb049a8ad568a4213d4dc9ddc49a2b72f8d0a54ea8c"
+      },
+      {
+        "file": "soft_coral.webp",
+        "sha256": "43c7bda19b0572884169c832b2ce0fa54703057bdd4659341f8418362c6169de"
+      }
+    ]
+  },
+  {
+    "id": "mangrove",
+    "group": "habitat",
+    "origin": "legacy-marimap",
+    "source": "mangrove.png",
+    "inputs": [
+      {
+        "file": "mangrove.png",
+        "sha256": "1ddc813693bb8a17ea917d983af40d78c9e644d8ea589ce61cd04d0e7a8de1fb"
+      }
+    ]
+  }
+]

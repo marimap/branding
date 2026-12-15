@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MariMap · Brand library</title>
+<style>
+@font-face{font-family:Mona;src:url(../src/fonts/MonaSans-latin-wdth-wght.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:#112641;font:15px/1.5 Mona,system-ui,sans-serif}
+header{background:white;border-bottom:1px solid #dbe4e8}main,header>div{width:min(92%,1330px);margin:auto}
+header>div,.row,.tabs,.links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div{height:78px;justify-content:space-between}header img{width:128px}
+button,input,select,a{font:inherit;color:inherit}button,select,input,a{border-radius:11px;padding:10px 15px;border:1px solid #dbe4e8;background:white;text-decoration:none}
+button,select,a{cursor:pointer;font-weight:550}button:hover,a:hover,.current{background:#edf3fc;color:#375e9f}
+.tabs{gap:4px}.tabs button{border:0}.row{justify-content:space-between}main{padding:38px 0 90px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,4vw,48px);font-weight:655;letter-spacing:-.05em;line-height:1.15}
+h2{font-size:23px;letter-spacing:-.03em;margin:28px 0 14px}small,p{color:#546b77}p{margin-top:7px}
+.tools{margin:24px 0 8px}#query{width:min(330px,100%)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(141px,1fr));border:1px solid #dbe4e8;gap:1px;background:#dbe4e8;border-radius:17px;overflow:hidden}
+.grid button{border:0;border-radius:0;text-align:center;padding:20px 4px 15px;font-size:13px;font-weight:510;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;line-height:1.3}
+.grid button span{min-height:34px;display:grid;place-items:center}
+.grid img{width:42px;height:42px}.grid.large img{width:89px;height:89px}
+.grid.large{grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}
+[hidden]{display:none!important}.night .grid button,.night .inspect{background:#112641;color:#fff}.night .grid button:hover{background:#1f3150}
+#logos .grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}#logos .grid img{height:110px;width:78%;object-fit:contain}
+dialog{max-width:min(515px,94%);width:100%;padding:24px;border:1px solid #dbe4e8;border-radius:20px;color:inherit}dialog::backdrop{background:#02101988}
+dialog h2{margin:0}.inspect{display:flex;justify-content:center;gap:20px;align-items:center;padding:28px;background:#f4f7f8;margin:20px 0;border-radius:12px}
+.inspect img{max-width:95%;max-height:166px}.links{margin:15px 0 0}.links a{font-size:13px}.links a:first-child{background:#4469aa;color:white}
+.palette{display:flex;gap:6px;flex-wrap:wrap}.palette button{display:inline-flex;align-items:center;gap:8px;font-size:13px}.palette button.current{border-color:#4469aa}
+i{width:19px;height:19px;border-radius:50%;border:1px solid #11264125}
+@media(max-width:680px){header img{width:100px}header>div{height:64px}main{padding-top:25px}button,input,select{padding:9px 10px}.grid,.grid.large{grid-template-columns:repeat(3,minmax(0,1fr))}.grid button{font-size:11px;overflow-wrap:anywhere}.grid.large img{width:74px;height:74px}.palette button{font-size:12px}.inspect{padding:10px;gap:12px}}
+.grid{background:var(--paper,#fff);gap:0;box-shadow:none}.grid button{box-shadow:0 0 0 .5px #dbe4e8}.night .grid{background:#112641}.night .grid button{box-shadow:0 0 0 .5px #34506f}
+.grid.large img{width:96px;height:96px}
+@media(min-width:1000px){.grid.large{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+@media(max-width:600px){.grid.large img{width:70px;height:70px}.grid button{padding:14px 4px;gap:8px}}
+#icons .grid{display:flex;flex-wrap:wrap}
+#icons .grid button{flex:1 0 142px}#icons .grid.large button{flex:1 0 176px}
+@media(max-width:600px){#icons .grid button,#icons .grid.large button{flex-basis:33.33%;min-width:0}}
+@media(min-width:940px){#icons .grid.large:has(> :nth-child(20):last-child) button{flex:0 0 20%}}
+@media(min-width:601px) and (max-width:939px){#icons .grid.large:has(> :nth-child(20):last-child) button{flex:0 0 25%}}
+@media(max-width:600px){#icons .grid.large:has(> :nth-child(20):last-child) button{flex:0 0 50%}}
+</style></head>
+<body><header><div><img src="../dist/lockup-horizontal/marimap-horizontal-color.svg" alt="MariMap"><div class="tabs"><button class="current" id="iconsTab">Icons</button><button id="logosTab">Logos</button></div></div></header>
+<main><div class="row"><h1 id="heading">Icon library</h1><small id="count"></small></div>
+<p id="intro">Choose an icon to inspect its details and download the SVG or PNG.</p>
+<div class="row tools"><input type="search" id="query" placeholder="Find an icon or category" aria-label="Find an icon or category"><select id="group" aria-label="Category"><option value="">All categories</option></select><div class="palette" id="pal"></div></div>
+<div id="icons"></div><div id="logos" hidden></div></main>
+<dialog id="details"><div class="row"><h2 id="name"></h2><button id="dismiss" aria-label="Close">Close</button></div><div id="detail"></div></dialog>
+<script>
+const {items,colors}=/*CATALOG*/
+const $=id=>document.getElementById(id)
+const groups={workspace:'Workspace essentials',scopes:'Projects, organisations & networks',governance:'Membership & governance',observations:'Environmental & field metrics',geography:'Maps & H3',field:'Field operations',ocean:'Environment & sensors',evidence:'Evidence & reporting',analytics:'Analysis & indicators',actions:'Editing & navigation',status:'Status & playback',wildlife:'Marine life',habitat:'Habitats',fieldwork:'Fieldwork',restoration:'Restoration',organisation:'Organisation & settings',surveys:'Sampling & surveys',imagery:'Imagery & annotation',data:'Data entry & review',navigation:'Workspaces & navigation',controls:'Common actions'}
+const essentials='organisation organisations new-organisation organisation-admin project projects new-project project-team network networks new-network network-coordinator portfolio funding-portfolio funder allocation contribution-request contribution-received protected-area workspace-switch'.split(' ')
+const synonyms={'seagrass-meadow':'sea grass turtle grass submerged meadow','mangrove':'red mangrove forest prop roots','mangrove-nursery':'underwater roots nursery fish','fringing-reef':'coral reef','protected-area':'MPA marine reserve','cell-cluster':'h3 grid aggregation',geography:'spatial','monitoring':'observe','sea-surface-temperature':'SST','temperature-anomaly':'SSTA','heat-exposure':'DHW degree heating weeks','bleaching-alert':'BAA5','vegetation-index':'NDVI','acidity':'pH','invertebrate':'shell mollusc','project-archive':'archive','source-search':'OBIS','data-source':'dataset','data-storage':'database','data-connection':'connector','habitat-map':'classification','signature':'sign','support':'help'}
+const words={'integration-api':'API integration','api-key':'API key','export-pdf':'Export PDF','scene-3d':'3D scene',edna:'eDNA',sat:'Satellite',hex:'H3 cell',quad:'Data grid',branch:'Branching',right:'Next',down:'Dropdown arrow',record:'Edit record',line:'Measure',pin:'Site location',office:'Office',expand:'Expand',shrink:'Collapse',flow:'Workflow'}
+const title=item=>words[item.id]||item.label[0].toUpperCase()+item.label.slice(1)
+let variant='blue',logos=false
+const kinds=[['lockup-horizontal','horizontal','Horizontal'],['lockup-stacked','stacked','Stacked'],['icon','icon','Globe'],['wordmark','wordmark','Wordmark']]
+const base=item=>variant+'/'+item.group+'/'+item.id
+const link=(f,t)=>`<a href="${f}" download>${t}</a>`
+const logoBase=([dir,name])=>['../dist/'+dir+'/','marimap-'+name+'-'+(variant==='blue'?'color':variant)]
+for(const [id,t] of Object.entries(groups))$('group').add(new Option(t,id))
+function draw(){
+ document.body.classList.toggle('night',variant==='white')
+ $('pal').innerHTML=Object.entries(colors).filter(([k])=>!logos||k!=='lagoon').map(([k,[a,b]])=>`<button data-theme="${k}" aria-pressed="${k===variant}" class="${k===variant?'current':''}"><i style="background:linear-gradient(120deg,${a} 50%,${logos?a:b} 50%)"></i>${k[0].toUpperCase()+k.slice(1)}</button>`).join('')
+ if(logos){
+ $('logos').innerHTML='<h2>Official lockups</h2><div class="grid">'+kinds.map((kind,i)=>`<button data-logo="${i}"><img src="${logoBase(kind).join('')}.svg" alt=""><span>${kind[2]}</span></button>`).join('')+'</div>'
+ $('count').textContent='4 formats · 3 colour variants'
+ return
+ }
+ const q=$('query').value.toLowerCase().replaceAll('organization','organisation').trim().replaceAll('-',' ')
+ let total=0
+ $('icons').innerHTML=Object.entries(groups).map(([k,heading])=>{
+ if($('group').value&&$('group').value!==k)return ''
+ if(k==='workspace'&&!$('group').value)return ''
+ const source=k==='workspace'?essentials.map(id=>items.find(x=>x.id===id)):items.filter(x=>x.group===k)
+ const list=source.filter(x=>[title(x),heading,x.label,x.kind,synonyms[x.id]].join(' ').toLowerCase().includes(q))
+ if(!list.length)return ''
+ total+=list.length
+ return `<h2>${heading}</h2><div class="grid ${list[0].kind==='illustration'||['restoration','organisation','workspace','governance','observations','scopes','geography','field','ocean','evidence','analytics','actions','status'].includes(k)?'large':''}">${list.map(x=>`<button data-icon="${x.id}"><img alt="" src="${base(x)}.svg"><span>${title(x)}</span></button>`).join('')}</div>`
+ }).join('')||'<p>No matching icons.</p>'
+ $('count').textContent=total+' of '+items.length+' icons'
+}
+function display(name,view,note,links){
+ $('name').textContent=name
+ $('detail').innerHTML=`<div class="inspect">${view}</div><p>${note}</p><div class="links">${links}</div>`
+ $('details').showModal()
+}
+document.addEventListener('click',ev=>{
+ const el=ev.target.closest('button')
+ if(!el)return
+ const {icon,logo,theme}=el.dataset
+ if(theme){variant=theme;draw()}
+ if(icon){
+ const x=items.find(a=>a.id===icon),s=base(x)
+ display(title(x),[...x.kind==='symbol'?[24,48,128]:[64,142]].map(n=>`<img width="${n}" src="${s}.svg" alt="">`).join(''),x.kind==='symbol'?'Interface symbol · 24 px and up':'Detailed illustration · 64 px and up',link(s+'.svg','SVG')+x.sizes.map(n=>link(s+'-'+n+'.png',n+' px PNG')).join(''))
+ }
+ if(logo!==undefined){
+ const kind=kinds[+logo],[dir,file]=logoBase(kind)
+ const sizes=[64,128,256,512,...(+logo===3?[]:[1024,2048]),...(+logo===2?[16,32,4096]:[])].sort((a,b)=>a-b)
+ display(kind[2],`<img alt="MariMap" src="${dir+file}.svg">`,'Original MariMap logo · '+variant,link(dir+file+'.svg','SVG')+sizes.map(n=>link(dir+'png/'+file+'-'+(+logo===2?'':'h')+n+'.png',n+' px PNG')).join(''))
+ }
+ if(el.id==='dismiss')$('details').close()
+ if(el.id.endsWith('Tab')){
+ logos=el.id==='logosTab'
+ if(logos&&variant==='lagoon')variant='blue'
+ for(const k of ['icons','logos','group','query'])$(k).hidden=k==='logos'?!logos:logos
+ $('logosTab').classList.toggle('current',logos);$('iconsTab').classList.toggle('current',!logos)
+ $('heading').textContent=logos?'Logo library':'Icon library'
+ $('intro').textContent=logos?'Choose a lockup to see all available PNG sizes and its master SVG.':'Choose an icon to inspect its details and download the SVG or PNG.'
+ draw()
+ }
+})
+$('query').oninput=draw
+$('group').onchange=draw
+draw()
+</script></body></html>
