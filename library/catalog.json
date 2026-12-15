@@ -1,0 +1,4627 @@
+{
+  "colors": {
+    "blue": [
+      "#4469aa",
+      "#7992c2"
+    ],
+    "navy": [
+      "#112641",
+      "#4469aa"
+    ],
+    "white": [
+      "#ffffff",
+      "#7992c2"
+    ],
+    "lagoon": [
+      "#112641",
+      "#4db8d1"
+    ]
+  },
+  "svg": "{variant}/{group}/{id}.svg",
+  "png": "{variant}/{group}/{id}-{size}.png",
+  "items": [
+    {
+      "id": "home",
+      "label": "home",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "workspaces",
+      "label": "workspaces",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "organisations",
+      "label": "organisations",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project",
+      "label": "project",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "projects",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "new-project",
+      "label": "new project",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-team",
+      "label": "project team",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-boundary",
+      "label": "project boundary",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-archive",
+      "label": "project archive",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "networks",
+      "label": "networks",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "network-member",
+      "label": "network member",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "network-coverage",
+      "label": "network coverage",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "new-network",
+      "label": "new network",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "partnership",
+      "label": "partnership",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "contribution-request",
+      "label": "contribution request",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "funder",
+      "label": "funder",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "allocation",
+      "label": "allocation",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "grant",
+      "label": "grant",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "funding-portfolio",
+      "label": "funding portfolio",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "public-access",
+      "label": "public access",
+      "group": "scopes",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "protected-area",
+      "label": "protected area",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "overlap",
+      "label": "overlap",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "grid-resolution",
+      "label": "grid resolution",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "cell-cluster",
+      "label": "cell cluster",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sample-points",
+      "label": "sample points",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "grid-rollup",
+      "label": "grid rollup",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "site-add",
+      "label": "site add",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "site-group",
+      "label": "site group",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "locate",
+      "label": "locate",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "compass",
+      "label": "compass",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "map-route",
+      "label": "map route",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fit-bounds",
+      "label": "fit bounds",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "zoom-in",
+      "label": "zoom in",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "zoom-out",
+      "label": "zoom out",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "draw-transect",
+      "label": "draw transect",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "depth-profile",
+      "label": "depth profile",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "habitat-map",
+      "label": "habitat map",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "aerial-view",
+      "label": "aerial view",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "orbit",
+      "label": "orbit",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "scene-3d",
+      "label": "scene 3d",
+      "group": "geography",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "monitoring",
+      "label": "monitoring",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "restoration",
+      "label": "restoration",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "survey",
+      "label": "survey",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "field-visit",
+      "label": "field visit",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "field-team",
+      "label": "field team",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sampling-effort",
+      "label": "sampling effort",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "strata",
+      "label": "strata",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "random-draw",
+      "label": "random draw",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fixed-station",
+      "label": "fixed station",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reserve-unit",
+      "label": "reserve unit",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "point-intercept",
+      "label": "point intercept",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "line-intercept",
+      "label": "line intercept",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "quadrat",
+      "label": "quadrat",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "invertebrate",
+      "label": "invertebrate",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "juvenile",
+      "label": "juvenile",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "adult",
+      "label": "adult",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tree-plot",
+      "label": "tree plot",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tissue-sample",
+      "label": "tissue sample",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "camera-trap",
+      "label": "camera trap",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "acoustics",
+      "label": "acoustics",
+      "group": "field",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sea-temperature",
+      "label": "sea temperature",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "heat-stress",
+      "label": "heat stress",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "water-quality",
+      "label": "water quality",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "salinity",
+      "label": "salinity",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "turbidity",
+      "label": "turbidity",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "dissolved-oxygen",
+      "label": "dissolved oxygen",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "acidity",
+      "label": "acidity",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "chlorophyll",
+      "label": "chlorophyll",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sea-current",
+      "label": "sea current",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "wave-height",
+      "label": "wave height",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tidal-range",
+      "label": "tidal range",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "rainfall",
+      "label": "rainfall",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "solar-radiation",
+      "label": "solar radiation",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sensor-station",
+      "label": "sensor station",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sensor-offline",
+      "label": "sensor offline",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "weather-buoy",
+      "label": "weather buoy",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "carbon-stock",
+      "label": "carbon stock",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fauna",
+      "label": "fauna",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "disease",
+      "label": "disease",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "human-pressure",
+      "label": "human pressure",
+      "group": "ocean",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "verified",
+      "label": "verified",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "review-queue",
+      "label": "review queue",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "evidence-pack",
+      "label": "evidence pack",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "source-search",
+      "label": "source search",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "source-code",
+      "label": "source code",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "field-notes",
+      "label": "field notes",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "report-template",
+      "label": "report template",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "report-edit",
+      "label": "report edit",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "comment",
+      "label": "comment",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "version-history",
+      "label": "version history",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "compare",
+      "label": "compare",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "signature",
+      "label": "signature",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "retention",
+      "label": "retention",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "export-pdf",
+      "label": "export pdf",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "print",
+      "label": "print",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "integration-api",
+      "label": "integration api",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-storage",
+      "label": "data storage",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-connection",
+      "label": "data connection",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "import-mapping",
+      "label": "import mapping",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "chain-of-custody",
+      "label": "chain of custody",
+      "group": "evidence",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "back",
+      "label": "back",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "previous",
+      "label": "previous",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "up",
+      "label": "up",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "move-up",
+      "label": "move up",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "move-down",
+      "label": "move down",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "open-external",
+      "label": "open external",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "more-horizontal",
+      "label": "more horizontal",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "more-vertical",
+      "label": "more vertical",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "menu-collapse",
+      "label": "menu collapse",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sort",
+      "label": "sort",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "swap",
+      "label": "swap",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "copy",
+      "label": "copy",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "save",
+      "label": "save",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "delete",
+      "label": "delete",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "redo",
+      "label": "redo",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "refresh",
+      "label": "refresh",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "rotate-left",
+      "label": "rotate left",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "rotate-right",
+      "label": "rotate right",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "hidden",
+      "label": "hidden",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "favourite",
+      "label": "favourite",
+      "group": "actions",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "info",
+      "label": "info",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "error",
+      "label": "error",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "success",
+      "label": "success",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "cancel",
+      "label": "cancel",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "remove-item",
+      "label": "remove item",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "add-item",
+      "label": "add item",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "incomplete",
+      "label": "incomplete",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "clock",
+      "label": "clock",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "offline",
+      "label": "offline",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "cloud-upload",
+      "label": "cloud upload",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "inbox",
+      "label": "inbox",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "email",
+      "label": "email",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sign-in",
+      "label": "sign in",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sign-out",
+      "label": "sign out",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "phone",
+      "label": "phone",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "contact-support",
+      "label": "contact support",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "play",
+      "label": "play",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "pause",
+      "label": "pause",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "skip-next",
+      "label": "skip next",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "skip-previous",
+      "label": "skip previous",
+      "group": "status",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "trend-up",
+      "label": "trend up",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "trend-down",
+      "label": "trend down",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "stable",
+      "label": "stable",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "time-series",
+      "label": "time series",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "bar-chart",
+      "label": "bar chart",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "multi-series",
+      "label": "multi series",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "performance",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "target",
+      "label": "target",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "timeline",
+      "label": "timeline",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "calculation",
+      "label": "calculation",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "label": "uncertainty",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "baseline",
+      "label": "baseline",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "method-break",
+      "label": "method break",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-gap",
+      "label": "data gap",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "biodiversity",
+      "label": "biodiversity",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "blue-carbon",
+      "label": "blue carbon",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "impact",
+      "label": "impact",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "restoration-facility",
+      "label": "restoration facility",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "survey-design",
+      "label": "survey design",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "taxon-tag",
+      "label": "taxon tag",
+      "group": "analytics",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "new-organisation",
+      "label": "new organisation",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "organisation-admin",
+      "label": "organisation admin",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "network-settings",
+      "label": "network settings",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "network-coordinator",
+      "label": "network coordinator",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "join-network",
+      "label": "join network",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "contributor",
+      "label": "contributor",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "auditor",
+      "label": "auditor",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "restricted-access",
+      "label": "restricted access",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "link-expiry",
+      "label": "link expiry",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "revoke-access",
+      "label": "revoke access",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-licence",
+      "label": "data licence",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "signed-report",
+      "label": "signed report",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "unsigned-report",
+      "label": "unsigned report",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reported-value",
+      "label": "reported value",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "recalculated-value",
+      "label": "recalculated value",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "discrepancy",
+      "label": "discrepancy",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "superseded",
+      "label": "superseded",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "funding-period",
+      "label": "funding period",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-milestone",
+      "label": "project milestone",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "contribution-received",
+      "label": "contribution received",
+      "group": "governance",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sea-surface-temperature",
+      "label": "sea surface temperature",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "temperature-anomaly",
+      "label": "temperature anomaly",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "heat-exposure",
+      "label": "heat exposure",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "bleaching-alert",
+      "label": "bleaching alert",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "water-extent",
+      "label": "water extent",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "vegetation-index",
+      "label": "vegetation index",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "bare-ground",
+      "label": "bare ground",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "snow-cover",
+      "label": "snow cover",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "land-temperature",
+      "label": "land temperature",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "population",
+      "label": "population",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "site-condition",
+      "label": "site condition",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "species-richness",
+      "label": "species richness",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fish-biomass",
+      "label": "fish biomass",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tag-scan",
+      "label": "tag scan",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "field-sample",
+      "label": "field sample",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "recording",
+      "label": "recording",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "planting-density",
+      "label": "planting density",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "mortality",
+      "label": "mortality",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "growth-rate",
+      "label": "growth rate",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "non-detection",
+      "label": "non detection",
+      "group": "observations",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sites",
+      "label": "sites",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "map",
+      "label": "map",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "calendar",
+      "label": "calendar",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "report",
+      "label": "report",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "office",
+      "label": "office",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "network",
+      "label": "network",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "portfolio",
+      "label": "portfolio",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "layers",
+      "label": "layers",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "pin",
+      "label": "pin",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "hex",
+      "label": "hex",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "overview",
+      "label": "overview",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "library",
+      "label": "library",
+      "group": "navigation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "plus",
+      "label": "plus",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "minus",
+      "label": "minus",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "arrow",
+      "label": "arrow",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "right",
+      "label": "right",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "down",
+      "label": "down",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "close",
+      "label": "close",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "check",
+      "label": "check",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "menu",
+      "label": "menu",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "search",
+      "label": "search",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "expand",
+      "label": "expand",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "shrink",
+      "label": "shrink",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sun",
+      "label": "sun",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "moon",
+      "label": "moon",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "file",
+      "label": "file",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "record",
+      "label": "record",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "upload",
+      "label": "upload",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "download",
+      "label": "download",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "undo",
+      "label": "undo",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "filter",
+      "label": "filter",
+      "group": "controls",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fish",
+      "label": "fish",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "leaf",
+      "label": "leaf",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "quad",
+      "label": "quad",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "line",
+      "label": "line",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "branch",
+      "label": "branch",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "flow",
+      "label": "flow",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sat",
+      "label": "sat",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "transect",
+      "label": "transect",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "bathymetry",
+      "label": "bathymetry",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "repeat-visit",
+      "label": "repeat visit",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sample-frame",
+      "label": "sample frame",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sensor-logger",
+      "label": "sensor logger",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "water-sample",
+      "label": "water sample",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "species-lookup",
+      "label": "species lookup",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "core-sample",
+      "label": "core sample",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "survey-plan",
+      "label": "survey plan",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "plot-census",
+      "label": "plot census",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "belt-transect",
+      "label": "belt transect",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "edna",
+      "label": "edna",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "stem-diameter",
+      "label": "stem diameter",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "canopy-cover",
+      "label": "canopy cover",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "bleaching-check",
+      "label": "bleaching check",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tide-gauge",
+      "label": "tide gauge",
+      "group": "surveys",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coral-reef",
+      "label": "coral reef",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coral-outplant",
+      "label": "coral outplant",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "nursery-tree",
+      "label": "nursery tree",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "fragment-plug",
+      "label": "fragment plug",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coral-splitting",
+      "label": "coral splitting",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reef-module",
+      "label": "reef module",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "seagrass",
+      "label": "seagrass",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "seagrass-plug",
+      "label": "seagrass plug",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "seed-dispersal",
+      "label": "seed dispersal",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "mangrove-roots",
+      "label": "mangrove roots",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "propagule",
+      "label": "propagule",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "tidal-channel",
+      "label": "tidal channel",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sediment-trap",
+      "label": "sediment trap",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reference-site",
+      "label": "reference site",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "survival-check",
+      "label": "survival check",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "cohort-tag",
+      "label": "cohort tag",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "site-recovery",
+      "label": "site recovery",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coral-larvae",
+      "label": "coral larvae",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "invasive-removal",
+      "label": "invasive removal",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "shoreline-stabilisation",
+      "label": "shoreline stabilisation",
+      "group": "restoration",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "organisation",
+      "label": "organisation",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "settings",
+      "label": "settings",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-settings",
+      "label": "project settings",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "members",
+      "label": "members",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "invite",
+      "label": "invite",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "roles",
+      "label": "roles",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "permissions",
+      "label": "permissions",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "share-access",
+      "label": "share access",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "audit-history",
+      "label": "audit history",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "integration",
+      "label": "integration",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "workspace-switch",
+      "label": "workspace switch",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "notifications",
+      "label": "notifications",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "project-folder",
+      "label": "project folder",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "organisation-profile",
+      "label": "organisation profile",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-permissions",
+      "label": "data permissions",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "preferences",
+      "label": "preferences",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "personal-profile",
+      "label": "personal profile",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "language",
+      "label": "language",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "help-centre",
+      "label": "help centre",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "api-key",
+      "label": "api key",
+      "group": "organisation",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "camera",
+      "label": "camera",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "photoquadrat",
+      "label": "photoquadrat",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "point-label",
+      "label": "point label",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "semantic-mask",
+      "label": "semantic mask",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "instance-mask",
+      "label": "instance mask",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "polygon",
+      "label": "polygon",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "brush",
+      "label": "brush",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "eraser",
+      "label": "eraser",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "positive-click",
+      "label": "positive click",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "negative-click",
+      "label": "negative click",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "assisted-label",
+      "label": "assisted label",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "batch-label",
+      "label": "batch label",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "visibility",
+      "label": "visibility",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "split-view",
+      "label": "split view",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "label-review",
+      "label": "label review",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "mask-boundary",
+      "label": "mask boundary",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "image-queue",
+      "label": "image queue",
+      "group": "imagery",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "spreadsheet",
+      "label": "spreadsheet",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "paste",
+      "label": "paste",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "number",
+      "label": "number",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "text",
+      "label": "text",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "dropdown",
+      "label": "dropdown",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coordinate",
+      "label": "coordinate",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "missing-value",
+      "label": "missing value",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "read-only",
+      "label": "read only",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "data-source",
+      "label": "data source",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "provenance",
+      "label": "provenance",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "warning",
+      "label": "warning",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sign-off",
+      "label": "sign off",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "attach",
+      "label": "attach",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sync",
+      "label": "sync",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "link",
+      "label": "link",
+      "group": "data",
+      "kind": "symbol",
+      "sizes": [
+        24,
+        48,
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "crab",
+      "label": "crab",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "dolphin",
+      "label": "dolphin",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reef-fish",
+      "label": "reef fish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "lobster",
+      "label": "lobster",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "manta-ray",
+      "label": "manta ray",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "ocean-sunfish",
+      "label": "ocean sunfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "moray-eel",
+      "label": "moray eel",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "nudibranch",
+      "label": "nudibranch",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "octopus",
+      "label": "octopus",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "orca",
+      "label": "orca",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "sea-sponge",
+      "label": "sea sponge",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "seahorse",
+      "label": "seahorse",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "starfish",
+      "label": "starfish",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "thresher-shark",
+      "label": "thresher shark",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "turtle",
+      "label": "turtle",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "whale-shark",
+      "label": "whale shark",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "whale",
+      "label": "whale",
+      "group": "wildlife",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "artificial-reef",
+      "label": "artificial reef",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "coral-nursery",
+      "label": "coral nursery",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "kelp-monitoring",
+      "label": "kelp monitoring",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "lionfish-monitoring",
+      "label": "lionfish monitoring",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "microfragmentation",
+      "label": "microfragmentation",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "diver-survey",
+      "label": "diver survey",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "reef-monitoring",
+      "label": "reef monitoring",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "seagrass-monitoring",
+      "label": "seagrass monitoring",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "underwater-photography",
+      "label": "underwater photography",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "dive-team",
+      "label": "dive team",
+      "group": "fieldwork",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "hard-coral",
+      "label": "hard coral",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "kelp-forest",
+      "label": "kelp forest",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "marine-ecology",
+      "label": "marine ecology",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "soft-coral",
+      "label": "soft coral",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    },
+    {
+      "id": "mangrove",
+      "label": "mangrove",
+      "group": "habitat",
+      "kind": "illustration",
+      "sizes": [
+        64,
+        256,
+        1024
+      ]
+    }
+  ]
+}
